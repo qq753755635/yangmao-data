@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,58 @@
   }
  ],
  "items": [
+  {
+   "id": "google-flow-free",
+   "cat": "tools",
+   "time": "11-29 11:15",
+   "hot": 90,
+   "badge": "最新",
+   "title": "Google Flow 每天免费 50 积分：Veo 3.1 Lite / Omni Flash 1.2 每天约 5 条短视频",
+   "quota": "每天 50 Flow 积分（每日刷新、不结转）：Veo 3.1 Lite 720p 每条 10 积分，约 5 条/天；Omni Flash 1.2 可做 3–10 秒 360p/720p 剪辑；另含图片生成、Scenebuilder、Flow agent",
+   "deadline": "常驻免费档（Veo 3.1 Fast/Quality 与 Omni 1.1 将于 2026-12-05 下线，免费档主力改为 1.2 与 Lite）",
+   "cond": "Google 账号即可，不绑卡、无订阅；⚠️ 免费档高峰时段（约 22:00–01:00 北京时间）视频生成可能不可用；须 18 岁以上、在支持地区；生成视频带 SynthID 隐形水印",
+   "steps": "打开 flow.google → Google 账号登录 → 每天 50 积分自动到账 → 选 Veo 3.1 Lite 或 Omni Flash 1.2 生成短视频",
+   "url": "https://flow.google/"
+  },
+  {
+   "id": "google-vids-free",
+   "cat": "tools",
+   "time": "11-29 11:15",
+   "hot": 88,
+   "badge": "最新",
+   "title": "Google Vids 免费 AI 视频：个人 Google 账号每月 60 秒 AI 剪辑 + 50 积分",
+   "quota": "个人账号每月 60 秒 AI 视频剪辑（约 3–4 条 15 秒）+ 50 AI 积分（配音等）+ 每月 6 次 AI 头像/视频生成；Gemini Omni 1.2 Flash 驱动，1080p",
+   "deadline": "常驻免费档（2026-09-23 上线，11 月 5 日升级至 Omni 1.2 Flash）",
+   "cond": "个人 Google 账号即可，不绑卡；仅桌面端 vids.new；⚠️ 个人账号 AI 视频编辑可能受限；生成视频带 SynthID 隐形水印",
+   "steps": "桌面浏览器打开 vids.new → Google 账号登录 → 选「Create AI videos」生成剪辑",
+   "url": "https://vids.new"
+  },
+  {
+   "id": "lg-exaone-25-free",
+   "cat": "api",
+   "time": "11-29 11:15",
+   "hot": 90,
+   "badge": "最新",
+   "title": "LG K-EXAONE 2.5 免费 API：750B 参数旗舰模型 $0 调用，OpenAI 兼容",
+   "quota": "K-EXAONE 2.5（750B 总参数、31B 激活）API 目前 $0/Token；OpenAI 兼容接口 https://api.exaone.ai，模型名 k-exaone_v2.5；擅长智能体编码/搜索/工具调用",
+   "deadline": "免费期未公布结束时间，LG 未公布后续定价与限速，以官网为准",
+   "cond": "在 docs.exaone.ai 注册领 API Key 即可，不绑卡；⚠️ 官方未公布限速与免费结束日，随时可能收费/限流，别把长期流程押在上面；模型主打韩语/英语，中文能力未明示；为技术验证模型",
+   "steps": "打开 docs.exaone.ai 注册 → 领 API Key → OpenAI 兼容客户端指到 https://api.exaone.ai，模型填 k-exaone_v2.5",
+   "url": "https://docs.exaone.ai"
+  },
+  {
+   "id": "deepgram-200-credit",
+   "cat": "api",
+   "time": "11-29 11:15",
+   "hot": 88,
+   "badge": "最新",
+   "title": "Deepgram 新账号送 $200 语音额度：STT/TTS/语音助手，不绑卡不过期",
+   "quota": "$200 新账号赠金（官方称不过期），约 4.3 万分钟 Nova-3 转写；覆盖 STT、TTS、Voice Agent API；按秒计费，Nova-3 预录 $0.0043/分钟",
+   "deadline": "常驻新账号赠金，官方称额度不过期",
+   "cond": "注册即领，不绑卡；⚠️ 余额低于 $10 时默认自动充值 $100（可去控制台关闭，务必先关）；Flux TTS 消费返赠活动至 2026-12-31（须先付费消费才返，别冲着返赠去）",
+   "steps": "打开 deepgram.com/pricing 注册 → 确认 $200 额度到账 → 控制台关掉自动充值 → 建 API Key 调用 STT/TTS",
+   "url": "https://deepgram.com/pricing"
+  },
   {
    "id": "flyio-free-tier",
    "cat": "server",
