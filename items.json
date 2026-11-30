@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,71 @@
   }
  ],
  "items": [
+  {
+   "id": "ccode-free-plan",
+   "cat": "tools",
+   "time": "11-30 11:15",
+   "hot": 88,
+   "badge": "最新",
+   "title": "CCode 免费版每月 $10 编程额度：终端编程 Agent，6 个开源模型免费用",
+   "quota": "每月 $10 用量额度（另有 $2/5 小时与 $5/周小额补充），6 个开源模型：GLM 5.3、Kimi K3.1 Pro、Qwen 4 Max、Qwen 3.8 Max、DeepSeek V4.1 Flash（约 2.3 万次请求）、GLM 5.3 Flash；终端 CLI 编程 Agent，可读/改/跑代码、委派子代理",
+   "deadline": "常驻免费档，无截止日（官方称免费档条款可变，以官网为准）",
+   "cond": "注册 + 绑定 GitHub 账号即解锁，不绑卡；一个 GitHub 账号只解锁一个 CCode 账号；Claude Opus 5.5 / GPT-6.1 Sol 须付费档",
+   "steps": "打开 ccode.si 注册 → 连接 GitHub 账号解锁免费版 → 装 CLI 选模型开始用",
+   "url": "https://ccode.si/pricing"
+  },
+  {
+   "id": "speechmatics-100-credit",
+   "cat": "api",
+   "time": "11-30 11:15",
+   "hot": 90,
+   "badge": "最新",
+   "title": "Speechmatics 新账号送 $100 语音额度：STT/TTS/语音助手，不绑卡",
+   "quota": "$100 新账号赠金（1 积分 = $1），约 833 小时 Melia 1 转写（$0.12/小时）或 263 小时 Enhanced；覆盖预录/实时转写、TTS（首 100 万字符免费）、语音助手模型；55+ 语言",
+   "deadline": "常驻新账号赠金，额度 12 个月内有效",
+   "cond": "注册即领，不绑卡；⚠️ 额度用完 API 自动暂停不扣费，加卡才会转按量付费；免费档实时并发 2 路",
+   "steps": "打开 speechmatics.com/pricing 注册 → 确认 $100 额度到账 → 建 API Key 调 STT/TTS",
+   "url": "https://www.speechmatics.com/pricing"
+  },
+  {
+   "id": "assemblyai-50-credit",
+   "cat": "api",
+   "time": "11-30 11:15",
+   "hot": 88,
+   "badge": "最新",
+   "title": "AssemblyAI 新账号送 $50 语音额度：约 185 小时转写，不绑卡",
+   "quota": "$50 新账号赠金，约 185 小时预录转写（STT-3.7 $0.21/小时）或 333 小时流式；STT-3.7（32 语言）、Universal-2（99 语言）、实时转写与语音助手模型",
+   "deadline": "常驻新账号赠金，官方未公布额度有效期",
+   "cond": "注册即领，不绑卡；免费档每分钟最多 5 个新流式连接；多声道按声道计费",
+   "steps": "打开 assemblyai.com/pricing 注册 → 确认 $50 额度到账 → 建 API Key 调转写接口",
+   "url": "https://www.assemblyai.com/pricing"
+  },
+  {
+   "id": "cartesia-free-tier",
+   "cat": "api",
+   "time": "11-30 11:15",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Cartesia 免费档每月 20K 积分：TTS/STT/语音助手，不绑卡",
+   "quota": "每月 20K 积分免费刷新：Sonic-3.6 TTS 约 25 分钟语音/月、Ink-2 STT 约 9 小时/月；另含 $1/月语音助手额度（约 33 分钟通话）",
+   "deadline": "常驻免费档，每月刷新不结转",
+   "cond": "注册即用，免费档不绑卡、无超额扣费（免费档不开通超额）；免费档无商用许可与即时语音克隆，商用从 $5/月 Pro 起",
+   "steps": "打开 cartesia.ai/pricing 注册选 Free 档 → 控制台建 API Key → 调 TTS/STT 接口",
+   "url": "https://cartesia.ai/pricing"
+  },
+  {
+   "id": "gladia-50-credit",
+   "cat": "api",
+   "time": "11-30 11:15",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Gladia 新账号送 €50 转写额度：100+ 语言语音转文字，不绑卡",
+   "quota": "€50 一次性转写额度，约 312 小时异步转写（Solaria-3）或 73 小时实时；100+ 语言、说话人分离、自定义词库、Audio-to-LLM（一句话完成转写+大模型分析）",
+   "deadline": "常驻新账号赠金，额度自注册起 1 年内有效",
+   "cond": "注册即领，不绑卡；⚠️ 一次性额度、用完即停，不自动续",
+   "steps": "打开 gladia.io 注册 → 确认 €50 额度到账 → 建 API Key 调转写接口",
+   "url": "https://www.gladia.io/product/audio-intelligence/speech-to-text-translation"
+  },
   {
    "id": "google-flow-free",
    "cat": "tools",
@@ -137,13 +202,14 @@
    "cat": "api",
    "time": "11-28 11:11",
    "hot": 92,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "智谱 AutoClaw 本周福利：登录领 1 亿 Token，11 月 29 日 23:59 清零",
    "quota": "国内版登录领 1 亿 Token（10,000 积分），海外版 5000 万 Token（5,000 积分）；每周福利，每账号限领一次",
    "deadline": "2026-11-29 23:59（北京时间）统一失效，不结转",
    "cond": "智谱账号登录客户端即领，不绑卡；⚠️ 领取和失效同一刻：今天领能用约 1.5 天，周日晚上领只剩几小时；国内海外是两套独立账号，各领各的",
    "steps": "打开 autoclaw.zhipuai.cn（国内）或 autoclaw.z.ai（海外）下载客户端 → 登录账号 → 客户端内领本周福利",
-   "url": "https://autoclaw.z.ai/en/blog/news/M11W4/"
+   "url": "https://autoclaw.z.ai/en/blog/news/M11W4/",
+   "status": "ended"
   },
   {
    "id": "manus-free-300",
