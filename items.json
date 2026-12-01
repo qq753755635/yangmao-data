@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,45 @@
   }
  ],
  "items": [
+  {
+   "id": "exa-free-tier",
+   "cat": "api",
+   "time": "12-01 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Exa 搜索 API 每月免费 $10 额度：给 AI Agent 用的联网搜索，不绑卡",
+   "quota": "每月 $10 免费额度（约 2500 次 Lite 搜索，$4/千次），另有一次性 $10 新手奖励（完成控制台引导后到账、不过期）；搜索/内容抓取/深度研究/监控/Answer 等接口全开；每月 1 日重置、不结转",
+   "deadline": "常驻免费档，每月刷新；每月额度不结转",
+   "cond": "注册即领，不绑卡；仅首个团队享每月额度；⚠️ 额度用完接口返回 402，需等下月重置；免费档不含 Exa Snapshot",
+   "steps": "打开 exa.ai/pricing 注册 → 首个团队每月 $10 自动到账 → 完成控制台引导再领 $10 一次性奖励 → 建 API Key 调搜索接口",
+   "url": "https://exa.ai/pricing"
+  },
+  {
+   "id": "datalab-free-20",
+   "cat": "api",
+   "time": "12-01 11:11",
+   "hot": 82,
+   "badge": "最新",
+   "title": "Datalab 文档处理 API 免费档：最高 $20 额度，OCR/解析/抽取都能跑",
+   "quota": "一次性最高 $20 免费额度（工作邮箱注册：注册 $10＋绑卡再得 $10；个人邮箱 $5＋$5）；Convert Lite $0.375/千页、Fast $1/千页、抽取 $4.5–$15/千页；$20 约可转 2 万页 Fast 档",
+   "deadline": "常驻免费档，一次性额度（官方未公布有效期）",
+   "cond": "注册即领首笔，不绑卡；要拿满 $20 须绑卡（工作邮箱）；⚠️ 额度用完即停，不自动扣费；免费档限速 25 请求/分钟",
+   "steps": "打开 datalab.to/pricing 注册 → 确认免费额度到账 → 建 API Key 调文档处理接口",
+   "url": "https://datalab.to/pricing"
+  },
+  {
+   "id": "genspark-free-100",
+   "cat": "tools",
+   "time": "12-01 11:11",
+   "hot": 84,
+   "badge": "最新",
+   "title": "Genspark 免费档：每天 100 积分，AI 智能体/幻灯片/表格/深度研究都能用",
+   "quota": "每天 100 积分（每日刷新、不结转），另有每周免费额度（Standard 模式文本/图片任务不耗积分）；Super Agent、AI Slides、AI Sheets、AI Docs、深度研究、AI 聊天/图片等，70+ 模型",
+   "deadline": "常驻免费档（官方帮助页称权益有效期至 2027-06-30）",
+   "cond": "注册即用，不绑卡；⚠️ 每天 100 积分有未公布的终身总量上限，刷满即停；免费档不能下载/导出文件、图片带水印、旗舰模型不可用；每日积分 24 小时后过期不叠加",
+   "steps": "打开 Genspark 官网注册 → 免费档每天自动补 100 积分 → 在 Super Agent / AI Slides 等产品里直接用",
+   "url": "https://jpw.genspark.ai/helpcenter/membership-plans"
+  },
   {
    "id": "ccode-free-plan",
    "cat": "tools",
@@ -346,26 +385,28 @@
    "cat": "api",
    "time": "11-26 11:11",
    "hot": 88,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "HeyGen Voice Turbo Free：排名第一的 TTS 模型限时免费到 11 月 30 日",
    "quota": "heygen-voice-1-turbo-free 模型 $0/百万字符，支持公开音色与即时克隆音色，39 种语言；不消耗余额",
    "deadline": "2026-11-30 免费截止",
    "cond": "注册 HeyGen 账号建 API Key 即可，不绑卡、不用充值；⚠️ 共享容量，忙时可能返回 429，无可用性/延迟保证；专业克隆音色不可用",
    "steps": "注册 HeyGen → API Keys 页建 Key → 调 POST /v3/models/audio/tts，model 设为 heygen-voice-1-turbo-free",
-   "url": "https://www.heygen.com/blog/heygen-voice-turbo"
+   "url": "https://www.heygen.com/blog/heygen-voice-turbo",
+   "status": "ended"
   },
   {
    "id": "fish-audio-s2-1-pro-free",
    "cat": "api",
    "time": "11-26 11:11",
    "hot": 86,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "Fish Audio S2.1 Pro 免费 TTS API：83 种语言、无硬性用量上限，到 11 月 30 日",
    "quota": "模型 s2.1-pro-free，$0/百万 UTF-8 字节，83 种语言，含语音克隆；无硬性字符上限（公平使用政策约束）",
    "deadline": "免费至 2026-11-30，官方称会提前通知变化",
    "cond": "注册 Fish Audio 账号建 API Key 即可，不绑卡；⚠️ 无 SLA、无延迟保证，免费请求可能被留存用于模型改进；年收入超 $100 万的商业场景先联系官方",
    "steps": "注册 fish.audio → 建 API Key → 调 https://api.fish.audio/v1/tts，model 设为 s2.1-pro-free",
-   "url": "https://fish.audio/blog/s2-1-pro-free-api/"
+   "url": "https://fish.audio/blog/s2-1-pro-free-api/",
+   "status": "ended"
   },
   {
    "id": "novita-sandbox-100",
@@ -502,13 +543,14 @@
    "cat": "tools",
    "time": "11-23 11:23",
    "hot": 88,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "Devin SWE-2 Flash 免费到 11 月 30 日",
    "quota": "Cognition 新模型 SWE-2 Flash 在 Devin 桌面端与 CLI 里免费使用，官方未公布额度数字",
    "deadline": "2026-11-30 免费截止",
    "cond": "不用绑卡；需 Devin 账号",
    "steps": "打开 Devin Desktop 或 CLI → 直接使用 SWE-2 Flash 模型",
-   "url": "https://cognition.ai/blog/swe-2-flash"
+   "url": "https://cognition.ai/blog/swe-2-flash",
+   "status": "ended"
   },
   {
    "id": "xfyun-spark-x2-6",
@@ -593,13 +635,14 @@
    "cat": "server",
    "time": "11-22 11:11",
    "hot": 86,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "阿里云双 11：ECS 99 元/年续费同价锁到 2029，轻量 38 元/年秒杀",
    "quota": "ECS 经济型 e 实例 2核2G/3M/40G：99 元/年，新老同享，每主体限 1 台，续费同价锁价至 2029-03-31；轻量 2核2G/40G/200M：38 元/年秒杀（每天 10:00、15:00 放量，仅新用户），抢不到有 68 元/年兜底款",
    "deadline": "2026-11-30 23:59:59 大促结束",
    "cond": "需阿里云实名；38 元轻量仅无付费记录新用户、限购 1 台，次年恢复原价约 459 元/年；99 元 e 实例与 199 元 u1 实例同主体只能保有 1 台；底价款不支持代金券",
    "steps": "登录阿里云 → 进双 11 会场 → 选 ECS 99 计划或轻量秒杀场次下单",
-   "url": "https://t.aliyun.com/U/3S7g58"
+   "url": "https://t.aliyun.com/U/3S7g58",
+   "status": "ended"
   },
   {
    "id": "amazon-quick-free",
@@ -701,8 +744,8 @@
    "hot": 89,
    "badge": "最新",
    "title": "国家超算互联网 SCNet 新用户送 1 亿 Token（仅自家客户端）",
-   "quota": "新用户 1 亿 Tokens（仅限自家客户端，限科学计算智能体）；另客户端旗舰模型词元不限量至 11 月 30 日",
-   "deadline": "旗舰模型不限量至 2026-11-30",
+   "quota": "新用户 1 亿 Tokens（仅限自家客户端，限科学计算智能体）；客户端旗舰模型词元不限量已于 2026-11-30 结束",
+   "deadline": "旗舰模型不限量已于 2026-11-30 结束；新用户 1 亿 Token 仍可领（以官网为准）",
    "cond": "需实名 + 下载官方客户端；无 API",
    "steps": "注册国家超算互联网 → 实名 → 下载客户端在客户端内使用",
    "url": "https://scnet.cn"
@@ -712,13 +755,14 @@
    "cat": "gpu",
    "time": "11-21 13:49",
    "hot": 87,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "Fireworks AI 免费微调 Muse Glimmer 30B 训练不要钱",
    "quota": "Muse Glimmer 30B 的 SFT/DPO/RL 训练免费；推理另行计费",
    "deadline": "2026-11-30 截止",
    "cond": "无需绑卡",
    "steps": "注册 Fireworks AI → 按官方博客指引提交训练任务",
-   "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free"
+   "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free",
+   "status": "ended"
   },
   {
    "id": "e2b-hobby",
@@ -778,14 +822,14 @@
    "cat": "api",
    "time": "11-20 09:12",
    "hot": 98,
-   "badge": "即将结束",
+   "badge": "已结束",
    "title": "七牛云 Conatus 每日免费 1 亿 Token 大模型随便造",
    "quota": "每日 1 亿 Token（活动免费模型 qiniu/conatus-free），每天 00:00 重置、不结转，活动结束即停",
    "deadline": "2026-11-30 23:59 活动结束",
    "cond": "注册即领，不用绑卡；活动期外不可付费续用",
    "steps": "注册七牛云 → 进 Conatus 活动页创建 API Key → 接口 https://api.qnaigc.com/v1 调用免费模型",
    "url": "https://www.qiniu.com",
-   "status": "active"
+   "status": "ended"
   },
   {
    "id": "kaggle-gpu",
@@ -934,7 +978,7 @@
    "hot": 69,
    "badge": "",
    "title": "Nebius AI Builder 批准送 $25 额度 另有 Tavily $25 / Toloka $50",
-   "quota": "Token Factory $25 额度 promo 码（欢迎邮件内另有 Tavily $25、Toloka $50）",
+   "quota": "AI Builder 批准送 $25 AI Cloud GPU 额度（Spot 价，约 H100 一天或 B300 一下午，不绑卡）＋ $25 Token Factory 额度码（欢迎邮件内另有 Tavily $25、Toloka $50）",
    "deadline": "Token Factory $25 额度码 2026-12-31 到期；AI Cloud 领取码 2027-06-30 前领取",
    "cond": "需申请 AI Builder Program 并获批；领取不用绑卡",
    "steps": "申请 Nebius AI Builder → 获批邮件里拿 promo 码 → 在 Token Factory 兑换",
@@ -1029,14 +1073,14 @@
    "id": "vultr-promo-credit",
    "cat": "server",
    "time": "11-14 09:46",
-   "hot": 64,
+   "hot": 88,
    "badge": "",
    "status": "active",
-   "title": "Vultr 新客优惠额度 $200–$300（第三方信息，未在官网直核）",
-   "quota": "新客优惠码 $200 / $250 / $300 三档（FLY300VULTR 等），不可叠加；本条来自第三方追踪站引用 Vultr 优惠页整理",
-   "deadline": "优惠码约 30 天过期",
-   "cond": "须绑卡（或 PayPal 约 $1）才能释放额度；⚠️ 低置信：未在 vultr.com 官网直接核实，注册前务必先到 vultr.com/coupons 复核优惠码是否还在，别从第三方买码",
-   "steps": "先打开 vultr.com/coupons 确认优惠码有效 → 再注册 Vultr → 绑卡后兑换",
+   "title": "Vultr 新客 $300 免费额度（官网优惠页已核实，30 天）",
+   "quota": "新客优惠 $300（另有 $250/$200 两档，不可叠加），30 天内用完；可开云主机/Bare Metal/K8s/GPU 等指定产品；$300 约可跑 A16 GPU 约 636 小时或一台 $24 服务器一个月",
+   "deadline": "注册后 30 天过期（以账单页显示为准）",
+   "cond": "⚠️ 须绑卡或 PayPal 才能释放额度（绑卡可 $0 押金，PayPal 最低 $5 充值并计入额度）；每账号限用一个优惠码；新客专享；优惠码 FLY300VULTR（官网 coupons 页在列）",
+   "steps": "打开 vultr.com/coupons 确认 $300 档 → 注册 Vultr → 邮箱验证后在账单页绑卡/PayPal 或输入 FLY300VULTR → 确认 $300 到账再开实例",
    "url": "https://www.vultr.com/coupons/"
   },
   {
