@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,123 @@
   }
  ],
  "items": [
+  {
+   "id": "qianwen-office-desktop",
+   "cat": "tools",
+   "time": "12-02 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "千问办公桌面端首次激活送 30 天基础版会员：每月 500 积分，不绑卡",
+   "quota": "首次激活桌面端送 30 天「个人基础版会员」（原价 28 元/月，每月 500 积分）；免费版另有注册送 300 积分（90 天有效）+ 每月 1 日再送 100 积分；标准模式不限量，支持文档/PPT/表格/网页生成",
+   "deadline": "限时活动（2026-11-14 起，结束时间官网提前公告）；会员有效期自激活日起 30 天",
+   "cond": "仅限此前未在桌面端发起过任务、且不在付费会员期内的个人账号；不绑卡；装了没用不算激活，须完成新手任务",
+   "steps": "下载安装千问办公桌面端 → 登录账号 → 完成新手任务（发起一个任务）→ 会员自动到账，左下角设置里查订阅和用量",
+   "url": "https://docs.qwenwork.cn/activity/desktop-activation-benefit"
+  },
+  {
+   "id": "siliconflow-xing41-free",
+   "cat": "api",
+   "time": "12-02 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "硅基流动 Xing4.1-Preview 限时免费：285B MoE 代码/智能体模型，1M 上下文",
+   "quota": "XingChenAGI/Xing4.1-Preview 输入/输出/缓存全免费（285B 总参数、17B 激活，1M 上下文，专为代码编程与长程 Agent 任务打造）；价目页免费模型增至 15 个",
+   "deadline": "限时免费至 2026-12-15 23:59（论坛口径），之后 12-15–12-30 为 2 折；以官网价目页为准",
+   "cond": "硅基流动账号即可，不绑卡；须实名认证（平台要求）；免费名单官方会调整，别把长期流程押在上面",
+   "steps": "登录 cloud.siliconflow.cn → 模型广场选 XingChenAGI/Xing4.1-Preview → 建 API Key 调用",
+   "url": "https://cloud.siliconflow.cn/models"
+  },
+  {
+   "id": "huawei-devkit-200-coupon",
+   "cat": "bonus",
+   "time": "12-02 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "华为云 DevKit 200 元代金券：大赛报名者码道发口令领，12-05 截止",
+   "quota": "200 元华为云体验代金券（不限金额，费用中心核实到账；另有 10 元普通激励券）；有效期至 2026-12-31，可买云服务器/续费",
+   "deadline": "2026-12-05 截止领取（仅限此前未领过者）；领到后有效期至 2026-12-31",
+   "cond": "⚠️ 须已报名 2026 华为开发者大赛·小红书 Skill 创新赛（报名已于 11-24 截止）+ 开发者实名认证 + 主账号；每天 10:00 码道发口令抢，先到先得；领券耗约 2.25 码道积分（赠送积分里扣）",
+   "steps": "开通码道 CodeArts 个人体验版（¥0/月）并装 HuaweiCloud Devkit 插件 → 每天 10:00 在码道对话框发口令「帮我领取华为开发者大赛·小红书skill创新赛华为云代金券」→ 去费用中心核实到账",
+   "url": "https://bbs.huaweicloud.com/blogs/534936"
+  },
+  {
+   "id": "mthreads-coding-plan-trial",
+   "cat": "tools",
+   "time": "12-02 11:11",
+   "hot": 84,
+   "badge": "最新",
+   "title": "摩尔线程 AI Coding Plan 限时 30 天免费体验：GLM-4.7 编程，每天限量 100 名",
+   "quota": "Free Trial ¥0，权益与 Lite Plan 相当；GLM-4.7 模型（国产算力 MTT S5000），支持 Claude Code、Cursor、OpenCode、Cline 等主流工具",
+   "deadline": "限时 30 天免费体验，领取成功之日起 30 天内有效（官方未写活动截止日）",
+   "cond": "每日限量 100 名开发者，先到先得；不绑卡（页面未写绑卡要求，领前确认）",
+   "steps": "打开 code.mthreads.com → 领 Free Trial → 按指引接入 Claude Code/Cursor 等工具使用",
+   "url": "https://code.mthreads.com/"
+  },
+  {
+   "id": "sensetime-xiaohuanxiong-free",
+   "cat": "tools",
+   "time": "12-02 11:11",
+   "hot": 85,
+   "badge": "最新",
+   "title": "商汤小浣熊免费版每日 300 积分：AI 办公（文档/PPT/深度搜索），¥0 永久",
+   "quota": "免费版 ¥0/永久：每天 300 积分（每日 0 点重置、不累计，仅限标准模型）；一次对话约 1–5 积分；含 PPT 生成、深度搜索、长文档解析、500MB 存储",
+   "deadline": "长期免费档，官方定价页标 ¥0/永久",
+   "cond": "注册即用，不绑卡；免费版仅限标准模型、无 Open API 调用",
+   "steps": "打开 xiaohuanxiong.com 注册 → 免费版每天自动补 300 积分 → 在对话里做文档/PPT/搜索任务",
+   "url": "https://xiaohuanxiong.com/pricing"
+  },
+  {
+   "id": "firecrawl-free-1000",
+   "cat": "api",
+   "time": "12-02 11:11",
+   "hot": 84,
+   "badge": "最新",
+   "title": "Firecrawl 免费档每月 1000 credits：网页抓取/搜索转 Markdown 供 AI 用，不绑卡",
+   "quota": "每月 1000 credits 免费刷新（约 1000 页抓取或 500 次搜索），抓取/爬取/搜索/结构化抽取/页面监控；2 个并发浏览器",
+   "deadline": "常驻免费档，每月刷新不结转",
+   "cond": "注册即用，不绑卡；额度用完接口返回 402，等下月重置，免费档不能买额外额度；限速 10 次/分钟（抓取/搜索）",
+   "steps": "打开 firecrawl.dev/pricing 注册选 Free 档 → 控制台建 API Key → 调 scrape/search/map 接口",
+   "url": "https://www.firecrawl.dev/pricing"
+  },
+  {
+   "id": "regolo-trial-1m",
+   "cat": "api",
+   "time": "12-02 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "Regolo 欧洲托管推理 API 试用 30 天：每天 100 万 Token，全 Core 模型，不绑卡",
+   "quota": "新账号 30 天试用，每天 100 万 Token（约 3000 万总量），全 Core 模型任用：gpt-oss-120b、Qwen3.8-27B、Gemma 4 31B、DeepSeek V4.1 Flash、GLM 5.2 等；OpenAI 兼容接口 api.regolo.ai/v1；欧盟托管、零数据留存",
+   "deadline": "注册起 30 天试用，到期转按量付费（不自动扣费）",
+   "cond": "邮箱注册即可，不绑卡；⚠️ 大模型有用量倍率（GLM 5.2 为 ×5），大模型烧额度更快；试用只限一次",
+   "steps": "打开 regolo.ai/pricing 注册 → 控制台复制 API Key → base URL 设 https://api.regolo.ai/v1 调用 Core 模型",
+   "url": "https://regolo.ai/pricing/"
+  },
+  {
+   "id": "junie-lite-free",
+   "cat": "tools",
+   "time": "12-02 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "JetBrains Junie Lite 免费：GPT-6 Luna 编程智能体，无额度数字，不绑卡",
+   "quota": "Junie Lite 免费档：当前模型 OpenAI GPT-6 Luna，官方不公布具体额度（日常使用基本不限量，达模型容量上限即停）；JetBrains 编程智能体 Junie（CLI 与 IDE 内 Air），支持计划/写码/测试/调试",
+   "deadline": "免费至 2026-12-31（官方页称不设到期，但同时写明有效期至 12-31，按 12-31 为准）",
+   "cond": "JetBrains 账号即可（免费账号也行），不绑卡、无需单独开通，首次请求自动开通；⚠️ 底层模型可能无通知更换；API Key 登录与企业版不含此档",
+   "steps": "装 Junie CLI 或在 JetBrains IDE 里开 Air → JetBrains 账号登录 → 运行 /model 选 Junie Lite 开始用",
+   "url": "https://junie.jetbrains.com/docs/junie-lite.html"
+  },
+  {
+   "id": "trae-free-credits",
+   "cat": "tools",
+   "time": "12-02 11:11",
+   "hot": 87,
+   "badge": "最新",
+   "title": "TRAE 免费版：注册送 2000 积分 + 每月登录 500 + 每日签到 100，字节 AI IDE",
+   "quota": "免费版：新用户注册一次性送积分（官方社区口径多为 2000，具体以账号到账为准）；每月首次登录再送 500 积分（当月有效）；每日签到 100 积分（31 天有效）；邀请好友双方各得 500（单人上限 3500）",
+   "deadline": "常驻免费档；学生认证另领 2000 积分截至 2026-12-31",
+   "cond": "注册即用，不绑卡；积分有有效期（签到/邀请 31 天、月赠当月有效），记得及时用；国内版与国际版规则略有不同",
+   "steps": "打开 trae.cn 下载桌面端 → 注册登录领新人积分 → 头像菜单点「签到」每天领 100 → 每月至少登录一次领 500",
+   "url": "https://www.trae.cn/"
+  },
   {
    "id": "exa-free-tier",
    "cat": "api",
@@ -215,13 +332,14 @@
    "cat": "api",
    "time": "11-28 11:11",
    "hot": 88,
-   "badge": "最新",
+   "badge": "已结束",
    "title": "PolyAI Dialog-RSN-1 新账号送 $100 额度：语音对话模型，12 月 1 日前注册",
    "quota": "$100 新账号赠金（原 $20，已上调），账号有效期内不过期；语音输出免费至 12 月 1 日；模型按 $0.02/接通分钟 + 文本 Token（输入 $2/百万、缓存 $0.2/百万、输出 $5/百万）计费",
    "deadline": "2026-12-01 前注册才有 $100；语音输出免费同日截止",
    "cond": "注册即领，不绑卡可先用（2 路并发）；加卡后并发提到 10 路；⚠️ 模型目前仅支持英语；电话线路与编排另计；官网定价页本次抓取未直接显示 $100 字样，口径来自官网定价页 11-18 至 11-22 多家复核与 Perq 11-27 验证，领前以注册页显示为准",
    "steps": "打开 poly.ai/pricing → 点 Try free 进 studio.poly.ai 注册 → 新账号确认 $100 到账 → 按文档调 Dialog-RSN-1 API",
-   "url": "https://poly.ai/pricing"
+   "url": "https://poly.ai/pricing",
+   "status": "ended"
   },
   {
    "id": "coarena-daily-5",
@@ -346,13 +464,14 @@
    "cat": "api",
    "time": "11-27 11:15",
    "hot": 90,
-   "badge": "最新",
+   "badge": "已结束",
    "title": "HiAPI 黑五：每天免费 10M DeepSeek V4.1 Flash Token，到 11 月 30 日",
    "quota": "每天前 10M DeepSeek V4.1 Flash Token 免费，当日 00:00 PT 清零不结转；另有充值返 5%–10%、图文音消费返 5%–20%（上限 $50/$100）",
    "deadline": "2026-11-30 23:59 PT（北京时间 12-01 15:59）",
    "cond": "⚠️ 须账号至少成功充值过一次（任意金额）才解锁免费额度；企业账号不参与；新号注册另送 200 credits",
    "steps": "注册 hiapi.ai → 任意金额充值一次 → 建 API Key → 调 deepseek-v4.1-flash 时加 header X-HiAPI-Promotion: deepseek-v41-flash-bf2026",
-   "url": "https://hiapi.ai/en/promotions/black-friday-2026"
+   "url": "https://hiapi.ai/en/promotions/black-friday-2026",
+   "status": "ended"
   },
   {
    "id": "agentrouter-50-credit",
@@ -517,13 +636,14 @@
    "cat": "server",
    "time": "11-24 11:25",
    "hot": 88,
-   "badge": "最新",
+   "badge": "已结束",
    "title": "OVHcloud 美国站黑五：首个 Public Cloud 项目送 $200，再购数据库服务加 $100",
    "quota": "最高 $300 Public Cloud 额度：首个 Public Cloud 基础设施项目送 $200，再购首个 Managed Databases 服务加 $100；额度到账后 90 天有效",
    "deadline": "黑五窗口至 2026-12-01 15:00 ET；额度到账后 90 天内用完",
    "cond": "仅限此前未买过 Public Cloud 服务的客户；须至少消费 $0.99，额度在收到 $0.99 后 30 天内到账；须绑支付方式，额度用完按标准价计费；仅限美国数据中心。注意：已有 OVH 账号之前 FREETRIAL 显示 Not eligible 是另一活动",
    "steps": "登录 OVHcloud 美国站 → 创建首个 Public Cloud 基础设施项目 → 消费满 $0.99 → 等额度到账（30 天内）",
-   "url": "https://us.ovhcloud.com/deals/"
+   "url": "https://us.ovhcloud.com/deals/",
+   "status": "ended"
   },
   {
    "id": "anyscale-100-credit",
@@ -822,14 +942,14 @@
    "cat": "api",
    "time": "11-20 09:12",
    "hot": 98,
-   "badge": "已结束",
+   "badge": "最新",
    "title": "七牛云 Conatus 每日免费 1 亿 Token 大模型随便造",
    "quota": "每日 1 亿 Token（活动免费模型 qiniu/conatus-free），每天 00:00 重置、不结转，活动结束即停",
-   "deadline": "2026-11-30 23:59 活动结束",
-   "cond": "注册即领，不用绑卡；活动期外不可付费续用",
+   "deadline": "2026-12-31 23:59 活动结束（12-02 官网核实：活动延期，原 11-30 截止）",
+   "cond": "须登录并完成实名认证，不用绑卡；活动期外不可付费续用；单笔充值>100 元可提至每日 10 亿 Token",
    "steps": "注册七牛云 → 进 Conatus 活动页创建 API Key → 接口 https://api.qnaigc.com/v1 调用免费模型",
-   "url": "https://www.qiniu.com",
-   "status": "ended"
+   "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+   "status": "active"
   },
   {
    "id": "kaggle-gpu",
