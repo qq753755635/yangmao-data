@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,58 @@
   }
  ],
  "items": [
+  {
+   "id": "wechat-miniprogram-ai-pack",
+   "cat": "api",
+   "time": "12-03 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "微信小程序成长计划：报名领 10 亿 Token + 10 万张生图 + 6 个月云开发，至 12-31",
+   "quota": "AI 资源包：10 亿文本 Token（混元 Hy4/Hy4-preview/Hy3 与 DeepSeek V4.1 Flash 等）+ 10 万张 AI 生图 + 1 年 We分析专业版；新开发者另得 6 个月 CloudBase 个人版云开发环境，已有环境的领 ¥120 抵扣券",
+   "deadline": "二期报名 2026-07-01 至 2026-12-31；资源包自申请成功起 6 个月内有效",
+   "cond": "须有微信小程序（个人开发者可参加，已有超 70% 是个人开发者）；每个小程序限参加一次；⚠️ 资源包仅限小程序端、云函数/CloudBase Run 服务端与控制台调用，不能作通用 API 钱包接外部后端；部分二期生图模型已于 12-01 下线、文本模型 hy4-preview 12-07 下线后自动切 hy4",
+   "steps": "登录微信公众平台 → 行业能力 → 小程序成长计划报名 → 按规则选云开发环境领资源包 → 在 CloudBase 控制台查看余额调用",
+   "url": "https://tcb.cloud.tencent.com/"
+  },
+  {
+   "id": "zcode-daily-300m",
+   "cat": "tools",
+   "time": "12-03 11:11",
+   "hot": 93,
+   "badge": "最新",
+   "title": "智谱 ZCode 每天免费领 3 亿 GLM-5.3-Flash Token：工作日 3 亿、周末 5 亿，夜间用",
+   "quota": "每天领 3 亿 GLM-5.3-Flash Token（周末 5 亿），一个月约 100 亿；GLM-5.3-Flash 为 320B 参数、1M 上下文的代码模型；免费账号可领，不用订阅 Coding Plan",
+   "deadline": "长期活动（官方未公布结束日）；每天 19:00 起领，23:00–次日 09:00 可用，次日 09:00 清零不结转",
+   "cond": "仅限 ZCode 桌面客户端内使用，不能导出 API Key 接 Cursor/Claude Code；仅限夜间窗口（23:00–09:00）与 GLM-5.3-Flash 一个模型，选错模型照扣自家套餐；免费档并发上限 3 个任务；不绑卡",
+   "steps": "装最新版 ZCode 客户端并登录智谱账号 → 每天 19:00 后点左下角活动卡片领取 → 切到 Global Building 通道并选 GLM-5.3-Flash → 23:00 后使用",
+   "url": "https://zcode.z.ai/cn"
+  },
+  {
+   "id": "fish-audio-s3-pro-free",
+   "cat": "api",
+   "time": "12-03 11:11",
+   "hot": 92,
+   "badge": "最新",
+   "title": "Fish Audio S3 Pro 免费 TTS API：s3-pro-free 模型 $0 调用，83 种语言/音色克隆",
+   "quota": "s3-pro-free 与旗舰 S3 Pro 同款模型 $0/百万字符（发音稳健度榜第一，95.8%）；支持预置音色、按描述设计新声音、即时音色克隆、[bracket] 语气标签与多说话人对话；另有 Pika 站内免费至 12-31、Vercel AI Gateway 免费至 12-31",
+   "deadline": "限时免费，官方文档未公布结束日；上线帖称免费 1 个月（2026-12-02 发布）；Pika/Vercel 渠道标至 2026-12-31",
+   "cond": "注册 Fish Audio 账号建 API Key 即可，不绑卡、不用充值；⚠️ 免费模型无延迟/SLA 保证、请求可能被留存用于模型改进；不带 TTFA/DPA/零数据留存保障（企业协议才有）；旧免费模型 s2.1-pro-free 已于 11-30 下线，别再调它（会按付费计费）",
+   "steps": "注册 fish.audio → 建 API Key → 调 POST https://api.fish.audio/v1/tts，model 设为 s3-pro-free（不要带 latency 参数）",
+   "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+  },
+  {
+   "id": "teleai-xing41-10b",
+   "cat": "api",
+   "time": "12-03 11:11",
+   "hot": 95,
+   "badge": "最新",
+   "title": "中国电信星辰 Xing4.1-Preview 免费领 10 亿 Token：285B 智能体/代码模型，至 12-15",
+   "quota": "10 亿 Tokens 资源包（价值 ¥999）免费领：Xing4.1-Preview（285B 总参数、17B 激活，1M 上下文，SuperCLUE 智能体/代码双榜前三），OpenAI 兼容接口；活动价输入 ¥0.3/百万、输出 ¥1.2/百万",
+   "deadline": "活动 2026-11-27 至 2026-12-15 23:59；领券后须在 10 日内核销，逾期失效",
+   "cond": "每个账号限领一次，仅主账号可领；须注册天翼 AI 开放平台账号并实名（按平台要求）；核销后资源包在控制台开通管理里 0 元购买",
+   "steps": "打开 console.teleai.com.cn/model-service-web/coupon 领 10 亿 Token 资源包券 → 10 日内在 PC 端登录天翼开放平台 → 星辰 MaaS 模型服务平台 → 开通管理，0 元核销购买 10 亿 Token 资源包 → 建 API Key 调用 Xing4.1-Preview",
+   "url": "https://console.teleai.com.cn/model-service-web/coupon"
+  },
   {
    "id": "qianwen-office-desktop",
    "cat": "tools",
@@ -451,13 +503,14 @@
    "cat": "api",
    "time": "11-27 11:15",
    "hot": 82,
-   "badge": "最新",
+   "badge": "已结束",
    "title": "Swarms 黑五兑换码 SWARMSFLASH：领 $15 免费额度，新号合计 $20",
    "quota": "兑换码 SWARMSFLASH 领 $15 免费额度；新账号另有 $5 注册赠金，合计 $20；可跑多智能体 swarm，含 GPT-5.6、Claude Opus 5、Gemini 3.1 Pro 等模型",
-   "deadline": "黑五活动至 2026-12-02（太平洋时间）；免费 token 日仅限 11-27 与 11-30 且仅 Pro/Premium 订户",
+   "deadline": "黑五活动已于 2026-12-02（太平洋时间）结束",
    "cond": "注册账号即可兑换，每账号限领一次；兑换本身不绑卡；充值另享 20% 加赠",
    "steps": "注册 cloud.swarms.world → 设置页 Credits 卡片 → Redeem a code 输入 SWARMSFLASH → 点 Redeem",
-   "url": "https://cloud.swarms.world/black-friday"
+   "url": "https://cloud.swarms.world/black-friday",
+   "status": "ended"
   },
   {
    "id": "hiapi-black-friday-2026",
@@ -506,8 +559,8 @@
    "hot": 88,
    "badge": "已结束",
    "title": "HeyGen Voice Turbo Free：排名第一的 TTS 模型限时免费到 11 月 30 日",
-   "quota": "heygen-voice-1-turbo-free 模型 $0/百万字符，支持公开音色与即时克隆音色，39 种语言；不消耗余额",
-   "deadline": "2026-11-30 免费截止",
+   "quota": "heygen-voice-1-turbo-free 模型：现官方改为仅前 3 次生成免费（不再限时免费）；支持公开音色与即时克隆音色，39 种语言；不消耗余额",
+   "deadline": "原限时免费已于 2026-11-30 结束；现仅前 3 次生成免费",
    "cond": "注册 HeyGen 账号建 API Key 即可，不绑卡、不用充值；⚠️ 共享容量，忙时可能返回 429，无可用性/延迟保证；专业克隆音色不可用",
    "steps": "注册 HeyGen → API Keys 页建 Key → 调 POST /v3/models/audio/tts，model 设为 heygen-voice-1-turbo-free",
    "url": "https://www.heygen.com/blog/heygen-voice-turbo",
@@ -705,9 +758,9 @@
    "hot": 85,
    "badge": "最新",
    "title": "Qoder 每天领 100 Credits + 新人 300 Credits 与 2 周试用",
-   "quota": "个人用户每天在桌面端领 100 Credits（每笔 30 天有效）；新注册另得 2 周专业版试用 + 300 Credits",
-   "deadline": "每日领取结束时间另行公告",
-   "cond": "Qoder CN 个人用户可领（体验版也可），企业订阅用户不适用；不绑卡",
+   "quota": "新注册得 2 周专业版试用 + 300 Credits；试用/付费订阅/会员卡用户每天在桌面端领 100 Credits（每笔 30 天有效）；Qwen3.8-Flash 每日 22:00–08:00 错峰 4 折",
+   "deadline": "每日领取结束时间另行公告；体验版停领自 2026-11-19 起",
+   "cond": "⚠️ 免费体验版用户自 2026-11-19 10:00 起不再开放每日领取（官网活动页 12-03 核实）；仅试用/付费订阅/会员卡可领；不绑卡",
    "steps": "装 Qoder CN 桌面端 → 左下角用量面板点礼物图标每天手动领 100 Credits；新用户注册即得 300 Credits 与 2 周试用",
    "url": "https://qoder.com/activities"
   },
