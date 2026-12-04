@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,84 @@
   }
  ],
  "items": [
+  {
+   "id": "runable-daily-1500",
+   "cat": "tools",
+   "time": "12-04 11:11",
+   "hot": 92,
+   "badge": "最新",
+   "title": "Runable 免费档每天 1500 积分：AI 智能体做网站/幻灯片/图片/调研，不绑卡",
+   "quota": "每天 1500 积分（每日重置不结转，每月上限 15000），建网站/App、幻灯片、图片、文档、调研、3000+ 插件；前沿模型 GPT 6 Astra、Claude Opus 5、Gemini 3.5 Flash、DeepSeek V4.1 Flash 等",
+   "deadline": "常驻免费档，无截止日",
+   "cond": "注册即用，不绑卡、无订阅；⚠️ 每日积分不结转，大任务可能一天不够用；视频生成须 Pro（$20/月）",
+   "steps": "打开 runable.com/pricing 注册免费账号 → 每天 1500 积分自动到账 → 描述任务让智能体执行",
+   "url": "https://runable.com/pricing"
+  },
+  {
+   "id": "intern-inkstone-token-plan",
+   "cat": "api",
+   "time": "12-04 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "书生·端砚 Token Plan：4 款自研模型限时免费 + 测试期每月送墨点",
+   "quota": "Intern-S2、Atria-Dawn、Agents-A1、Sage-A1.5 四款限时免费（输入输出 0 墨点）；测试期每月送免费墨点（第三方口径每月 10 墨点，1 墨点约抵 5 亿缓存输入 Token），可用于 DeepSeek V4.1 Flash、GLM-5.3、Kimi K2.6 等第三方模型",
+   "deadline": "限时免费与测试期均未公布结束日；旧版 InternLM 入口 2027-01-26 停用",
+   "cond": "注册即用，不绑卡；⚠️ 每月墨点数额官方页未直接公布（第三方实测 10 墨点/月），按月清零不结转；全部 Key 共享一个墨点余额与限速；大陆站",
+   "steps": "打开 discovery.intern-ai.org.cn 注册 → Token Plan 页创建 API Key（只显示一次，记得保存）→ OpenAI 兼容接口 https://discovery-api.intern-ai.org.cn/v1，模型填 intern-s2 等免费模型",
+   "url": "https://discovery.intern-ai.org.cn/token-plan/home"
+  },
+  {
+   "id": "workbuddy-hy4-flash-free",
+   "cat": "tools",
+   "time": "12-04 11:11",
+   "hot": 89,
+   "badge": "最新",
+   "title": "腾讯 WorkBuddy 混元 Hy4 flash 限时免费至 12/31：224B 模型端内免费用",
+   "quota": "Hy4 flash（224B 总参/12B 激活、1M 上下文、视觉理解）在 WorkBuddy 端内限时免费：每日免费额度（订阅用户更高），主打 PPT、文档、表格修复等日常任务；模型已开源",
+   "deadline": "限时免费至 2026-12-31 23:59（11-30 官方延期公告）",
+   "cond": "WorkBuddy 账号即可，不绑卡；⚠️ 仅限 WorkBuddy/元宝等端内使用，不是 API 免费额度（TokenHub API 侧为 5 折）；每日额度用完可消耗积分继续，高峰可能排队",
+   "steps": "打开 WorkBuddy（或元宝）→ 模型列表选 Hy4 flash → 在端内直接用",
+   "url": "https://hy.tencent.com/research/hy4-flash"
+  },
+  {
+   "id": "glm-coding-trial-card",
+   "cat": "tools",
+   "time": "12-04 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "智谱 GLM Coding Plan 体验卡：7 天 2000 积分免费试用，Claude Code/Cursor 都能接",
+   "quota": "7 天体验卡 2000 积分（约 2000 万 Token），限从未订阅过 GLM Coding Plan 的用户；积分可用于 Claude Code、Codex、Cursor、TRAE、ZCode 等工具与模型",
+   "deadline": "领取后第 7 天到期，没用完作废；每日限量 1 万张，先到先得",
+   "cond": "须手机号注册 + 实名；不绑卡；⚠️ 积分仅限 Coding Plan 工具/模型，不能抵标准 API 账单、不能提现；活动页为前端渲染，领前以页面显示为准",
+   "steps": "登录 bigmodel.cn/activity/trial-card/ 领取体验卡 → 按指引接入 Claude Code/Cursor 等工具使用",
+   "url": "https://bigmodel.cn/activity/trial-card/"
+  },
+  {
+   "id": "sandscale-free-100",
+   "cat": "server",
+   "time": "12-04 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Sandscale 免费档每月 100 vCPU 小时：Firecracker 微虚拟机沙箱，不绑卡",
+   "quota": "每月 100 awake vCPU 小时免费（暂停不计费）：同时 3 个沙箱、每台最高 2 vCPU/4GB 内存、单次最长 4 小时、5GB 存储、1 个工作区；每个沙箱独立 Firecracker 微虚拟机",
+   "deadline": "常驻免费档，每月刷新",
+   "cond": "注册即用，免费档不绑卡（超额不停机、只等下月续额）；⚠️ 仅美国弗吉尼亚节点，无 GPU、Windows/macOS；适合跑 Agent 代码沙箱，不是通用云主机",
+   "steps": "打开 sandscale.dev 注册免费账号 → 按文档用 API/CLI/MCP 创建沙箱跑代码",
+   "url": "https://sandscale.dev"
+  },
+  {
+   "id": "deepseek-harness-6-yuan",
+   "cat": "api",
+   "time": "12-04 11:11",
+   "hot": 82,
+   "badge": "最新",
+   "title": "DeepSeek Harness 桌面端登录领 ¥6 体验赠金：约 1.2 亿缓存输入 Token，7 天有效",
+   "quota": "登录桌面端即领 ¥6 体验赠金（官方估算约 1.2 亿缓存输入 + 52 万输出 Token）；11/18 起模型调用触发的服务端搜索与网页抓取不再按次收费",
+   "deadline": "先到先得；到账后 7 天有效",
+   "cond": "须下载官方桌面端并登录 DeepSeek 账号；⚠️ 赠金数额与有效期来自客户端内活动提示，官方公开页未刊载，以客户端实际显示为准；仅桌面端",
+   "steps": "打开 deepseek.com/harness 下载桌面端 → 安装登录 DeepSeek 账号 → 在客户端内领取 ¥6 赠金",
+   "url": "https://www.deepseek.com/harness/"
+  },
   {
    "id": "wechat-miniprogram-ai-pack",
    "cat": "api",
@@ -926,16 +1004,15 @@
   {
    "id": "fireworks-glimmer",
    "cat": "gpu",
-   "time": "11-21 13:49",
+   "time": "12-04 11:11",
    "hot": 87,
-   "badge": "已结束",
-   "title": "Fireworks AI 免费微调 Muse Glimmer 30B 训练不要钱",
+   "badge": "最新",
+   "title": "Fireworks AI 免费微调 Muse Glimmer 30B 训练不要钱，延期至 12 月 7 日",
    "quota": "Muse Glimmer 30B 的 SFT/DPO/RL 训练免费；推理另行计费",
-   "deadline": "2026-11-30 截止",
+   "deadline": "2026-12-07 截止（官方 12-01 更新：免费训练延期，原 11-30 已延至 12-07）",
    "cond": "无需绑卡",
    "steps": "注册 Fireworks AI → 按官方博客指引提交训练任务",
-   "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free",
-   "status": "ended"
+   "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free"
   },
   {
    "id": "e2b-hobby",
