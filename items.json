@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,84 @@
   }
  ],
  "items": [
+  {
+   "id": "acecloud-200-credit",
+   "cat": "server",
+   "time": "12-05 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "AceCloud 新用户送 ₹20,000（约 $200）免费额度：GPU 实例/云主机/K8s 全能用，不绑卡",
+   "quota": "新用户 ₹20,000 免费额度（国际账号约 $200），30 天内有效；可用于 GPU 实例、云主机、存储、Kubernetes、数据库全部产品；GPU 独享直通（A100/H100/H200/RTX Pro 6000 等），存储零流出费用",
+   "deadline": "注册后 30 天内有效（常驻新用户福利，无固定截止日）",
+   "cond": "新用户注册邮箱验证即领，不绑卡；⚠️ 停机实例仍收存储/公网 IP 费，用完额度要彻底删除实例和卷才停费；印度/美国两个区域，数据不出所选区",
+   "steps": "打开 acecloud.ai 注册邮箱验证 → 控制台确认 ₹20,000 额度到账 → 开 GPU 实例或云主机使用",
+   "url": "https://acecloud.ai"
+  },
+  {
+   "id": "kiro-students-1000",
+   "cat": "tools",
+   "time": "12-05 11:11",
+   "hot": 92,
+   "badge": "最新",
+   "title": "Kiro 学生版每月 1000 积分免费 1 年：AWS 官方编程 IDE，不绑卡",
+   "quota": "验证通过后每月 1000 积分，连续 12 个月（共 12000 积分），含 Pro 级付费模型；IDE/CLI/Web/Crew 四端通用；免费版平时仅 50 积分/月",
+   "deadline": "验证通过起 1 年有效；到期自动降回免费版（50 积分/月）",
+   "cond": "⚠️ 仅限 Kiro 名单内大学在读学生（截至 11-21 共 174 所，名单持续扩），须 SheerID 验证（姓名+生日+学校邮箱）；每人只能验证一次，验证前确认信息无误；每月积分不结转、不能买加量包；已有 Kiro 账号也可验证",
+   "steps": "打开 kiro.dev/students → 用 Google/GitHub/AWS Builder ID 登录 Kiro 账号 → 设置页 Students 区选学校 → SheerID 验证 → 通过后每月 1000 积分自动到账",
+   "url": "https://kiro.dev/students/"
+  },
+  {
+   "id": "isaacus-100-credit",
+   "cat": "api",
+   "time": "12-05 11:11",
+   "hot": 80,
+   "badge": "最新",
+   "title": "Isaacus 新用户送 $100 API 额度：向量/重排/分类模型免费调",
+   "quota": "$100 新用户免费额度；模型按 Token 计费：Kanon 2.5/2 Embedder 与 Reranker $0.35/百万、Universal Classifier $1/百万、Answer Extractor $1.5/百万、Enricher $3.5/百万；$100 约可跑 2.8 亿 Embedding Token",
+   "deadline": "常驻新用户赠金，官网未公布额度有效期",
+   "cond": "⚠️ 只有向量/重排/分类/答案抽取/富化模型，没有聊天生成模型，别当通用 LLM 用；注册即领，官网定价页未写绑卡要求，领前确认",
+   "steps": "打开 isaacus.com/pricing 注册 → 按量付费档确认 $100 额度到账 → 建 API Key 调 Kanon 系列模型",
+   "url": "https://isaacus.com/pricing"
+  },
+  {
+   "id": "oumi-free-50",
+   "cat": "gpu",
+   "time": "12-05 11:11",
+   "hot": 84,
+   "badge": "最新",
+   "title": "Oumi 免费版送 $25–$50 额度用 3 个月：模型微调/蒸馏/评测平台",
+   "quota": "免费版 $0：企业邮箱注册送 $50、个人邮箱 $25，3 个月内可用；含 Oumi Agent 自动微调、数据合成/清洗、SFT 与 LoRA/QLoRA 训练、开闭源模型评测；推理可选 DeepSeek V4.1 Flash、GLM-5.3 Flash、Kimi K2.6 等",
+   "deadline": "额度自注册起 3 个月内有效",
+   "cond": "注册即领，不绑卡（官网定价页未写绑卡要求）；⚠️ 免费版不能下载模型权重（Pro 每月可下 1 次）；额度只抵平台内训练/推理用量",
+   "steps": "打开 oumi.ai/pricing 注册免费版 → 企业邮箱到账 $50、个人邮箱 $25 → 在平台内建微调/评测任务",
+   "url": "https://oumi.ai/pricing"
+  },
+  {
+   "id": "packet-token-factory-free",
+   "cat": "api",
+   "time": "12-05 11:11",
+   "hot": 80,
+   "badge": "最新",
+   "title": "packet.ai Token Factory 上线推广免费 1 个月：DeepSeek/MiniMax/Qwen 开放模型 API",
+   "quota": "上线推广期 3 个模型免费调用 1 个月：DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5 1.5B Instruct；OpenAI 兼容接口 https://api.packet.ai/v1，支持流式/JSON 模式/工具调用",
+   "deadline": "上线推广免费 1 个月，到期后按量计费（官网未写具体结束日）",
+   "cond": "注册即用；⚠️ 官网称「Sign up, top up, launch」，领前确认免费 API 是否需先充值；免费期只含 3 个模型，GPU 按小时另计费",
+   "steps": "打开 packet.ai/token-factory 注册 → 建 API Key → base URL 设 https://api.packet.ai/v1 调 3 个免费模型",
+   "url": "https://packet.ai/token-factory"
+  },
+  {
+   "id": "opencode-zen-free-models",
+   "cat": "tools",
+   "time": "12-05 11:11",
+   "hot": 85,
+   "badge": "最新",
+   "title": "OpenCode Zen 轮换免费模型：DeepSeek V4.1 Flash、Hy4 flash 等 12 款免费用",
+   "quota": "OpenCode 内免费模型轮换：DeepSeek V4.1 Flash、Hy4 flash、MiMo-V2.6-Flash、Nemotron 3.5 Lightning/Super VL、SubQ Savant 1.4、Flint 40B、Jev 1.13、Tinsel/Tidepool/Seaglass/Iceman 等带 Free 后缀的模型",
+   "deadline": "限时轮换免费，阵容与结束日以 OpenCode 官方模型页为准",
+   "cond": "须装 OpenCode 并登录账号，免费模型仅限 OpenCode 内使用，不能导出 Key 接其他客户端；⚠️ 免费阵容会轮换，别把长期流程押在某个模型上；不绑卡",
+   "steps": "装 OpenCode → 登录账号 → /models 里选带 Free 后缀的模型直接用",
+   "url": "https://opencode.ai/v2/docs/console/models/"
+  },
   {
    "id": "runable-daily-1500",
    "cat": "tools",
@@ -189,13 +267,14 @@
    "cat": "bonus",
    "time": "12-02 11:11",
    "hot": 90,
-   "badge": "最新",
+   "badge": "已结束",
    "title": "华为云 DevKit 200 元代金券：大赛报名者码道发口令领，12-05 截止",
    "quota": "200 元华为云体验代金券（不限金额，费用中心核实到账；另有 10 元普通激励券）；有效期至 2026-12-31，可买云服务器/续费",
-   "deadline": "2026-12-05 截止领取（仅限此前未领过者）；领到后有效期至 2026-12-31",
+   "deadline": "已结束：大赛报名已于 2026-11-24 截止，领取 2026-12-05 截止，未报名者已无法参与；已领的券有效期至 2026-12-31",
    "cond": "⚠️ 须已报名 2026 华为开发者大赛·小红书 Skill 创新赛（报名已于 11-24 截止）+ 开发者实名认证 + 主账号；每天 10:00 码道发口令抢，先到先得；领券耗约 2.25 码道积分（赠送积分里扣）",
    "steps": "开通码道 CodeArts 个人体验版（¥0/月）并装 HuaweiCloud Devkit 插件 → 每天 10:00 在码道对话框发口令「帮我领取华为开发者大赛·小红书skill创新赛华为云代金券」→ 去费用中心核实到账",
-   "url": "https://bbs.huaweicloud.com/blogs/534936"
+   "url": "https://bbs.huaweicloud.com/blogs/534936",
+   "status": "ended"
   },
   {
    "id": "mthreads-coding-plan-trial",
