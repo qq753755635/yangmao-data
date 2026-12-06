@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,45 @@
   }
  ],
  "items": [
+  {
+   "id": "firmable-250-credit",
+   "cat": "api",
+   "time": "12-06 11:11",
+   "hot": 85,
+   "badge": "最新",
+   "title": "Firmable 数据 API 上线推广：新账号送 $250 额度（之后 $100），每月再送 $10，不绑卡",
+   "quota": "上线推广周内注册送 $250 额度（1000 credits，约 1000 条公司/人物档案或 25000 次 Decisions 问答）；推广周后新账号送 $100；每月 1 日再送 $10（40 credits）；覆盖 2100 万+ 公司、1.41 亿+ 决策者数据，REST + MCP",
+   "deadline": "上线推广周内注册领 $250（2026-11-30 上线，推广周结束后新账号改为 $100）；每月 $10 长期送",
+   "cond": "注册即领，不绑卡、无销售电话；⚠️ 这是 B2B 公司/人物数据 API（查公司、找决策者、AI 智能体调用），不是聊天大模型 API，做获客/背调才用得上；额度按量消耗，用完即停不自动扣费",
+   "steps": "打开 developer.firmable.ai 注册开发者账号 → 领免费 API Key（fbl_dev_ 开头）→ 按文档调公司/人物查询接口",
+   "url": "https://developer.firmable.ai/pricing"
+  },
+  {
+   "id": "openference-free-models",
+   "cat": "api",
+   "time": "12-06 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Openference 免费模型轮换：DeepSeek V4.1 Flash 免费到 2027-01-31，另有 Inkling/Qwen4 免费",
+   "quota": "限时免费模型（OpenAI 兼容接口 api.openference.com/v1，须流式调用）：DeepSeek-V4.1-Flash-1017-Free（1M 上下文，免费至 2027-01-31）、Inkling-2-Mini-Uncensored-Free（256K，至 2026-12-31）、Qwen4-35B-A3B-Uncensored-Free（256K，至 2026-12-11）；免费调用不扣任何额度",
+   "deadline": "DeepSeek 免费至 2027-01-31；Inkling 至 2026-12-31；Qwen4 至 2026-12-11（均为 UTC，到期即下线）",
+   "cond": "⚠️ 免费档账号须账户余额 ≥$1 才能调免费模型（免费调用本身不扣这 $1，相当于先充 $1 备用金；订阅用户无此要求）；仅支持流式请求；每日免费额度官方未公布具体数额，用完报 429 次日重置；免费阵容会轮换",
+   "steps": "注册 openference.com 账号 → 账户余额保持 ≥$1（或订阅 Minion/Boss）→ 建 API Key → base URL 设 https://api.openference.com/v1，模型填 DeepSeek-V4.1-Flash-1017-Free，流式调用",
+   "url": "https://openference.com/free-ai-api"
+  },
+  {
+   "id": "hetzner-50-credit",
+   "cat": "server",
+   "time": "12-06 11:11",
+   "hot": 84,
+   "badge": "最新",
+   "title": "Hetzner 新客送 €50 额度：云主机/独服/存储全能用，兑换码 HetznerPromo26/4",
+   "quota": "新账号 €50  starting credit，可用于 Hetzner 全部产品（云主机、独服、存储盒等）；最便宜云主机约 €5.49/月，€50 够开一台高配用一个月",
+   "deadline": "注册后 14 天内兑换；⚠️ 额度只在兑换当月有效（到当月月底作废），月初兑换最划算，月末兑换只剩几天",
+   "cond": "仅限新账号；须通过 Hetzner 身份验证（KYC）；⚠️ 额度只抵当月账单、月底清零，别指望分摊到几个月；新账号偶有限制建机，先确认能开机再规划用途",
+   "steps": "注册 hetzner.com 账号并完成身份验证 → 账号页 User Account → Promo Codes 输入 HetznerPromo26/4 兑换 → 额度自动抵扣当月账单",
+   "url": "https://www.hetzner.com/promo-code/"
+  },
   {
    "id": "acecloud-200-credit",
    "cat": "server",
@@ -361,10 +400,10 @@
    "hot": 86,
    "badge": "最新",
    "title": "Exa 搜索 API 每月免费 $10 额度：给 AI Agent 用的联网搜索，不绑卡",
-   "quota": "每月 $10 免费额度（约 2500 次 Lite 搜索，$4/千次），另有一次性 $10 新手奖励（完成控制台引导后到账、不过期）；搜索/内容抓取/深度研究/监控/Answer 等接口全开；每月 1 日重置、不结转",
+   "quota": "每月 $10 免费额度（约 2500 次 Lite 搜索，$4/千次），另有一次性 $10 新手奖励（完成控制台引导后到账、不过期）；Fireship 观众页新账号另领 $50（90 天有效）；另有第三方实测兑换码 EXA20FREEBUFF / EXA20FIRESHIP 各 $20（可叠加，以账单页显示为准）；搜索/内容抓取/深度研究/监控/Answer 等接口全开；每月 1 日重置、不结转",
    "deadline": "常驻免费档，每月刷新；每月额度不结转",
-   "cond": "注册即领，不绑卡；仅首个团队享每月额度；⚠️ 额度用完接口返回 402，需等下月重置；免费档不含 Exa Snapshot",
-   "steps": "打开 exa.ai/pricing 注册 → 首个团队每月 $10 自动到账 → 完成控制台引导再领 $10 一次性奖励 → 建 API Key 调搜索接口",
+   "cond": "注册即领，不绑卡；仅首个团队享每月额度；⚠️ 额度用完接口返回 402，需等下月重置；免费档不含 Exa Snapshot；兑换码为第三方 11 月实测口径、官方页未刊载，过期或达上限会兑不上，以账单页实际到账为准",
+   "steps": "打开 exa.ai/pricing 注册 → 首个团队每月 $10 自动到账 → 完成控制台引导再领 $10 一次性奖励 → 新账号可再去 exa.ai/fireship 领 $50 → 账单页输入兑换码 EXA20FREEBUFF、EXA20FIRESHIP 试兑 → 建 API Key 调搜索接口",
    "url": "https://exa.ai/pricing"
   },
   {
@@ -956,7 +995,7 @@
    "title": "Google Cloud 新客 $300 额度 + 永久免费 e2-micro 小鸡",
    "quota": "$300 新客额度（90 天）；另有 20+ 永久免费产品：每月 1 台 e2-micro 实例、Cloud Run 每月 200 万次请求、5GB 存储、BigQuery 每月 1TB 查询",
    "deadline": "$300 额度 90 天；免费层额度长期有效",
-   "cond": "新客专享；需绑卡验证，不升级付费账号不扣费；⚠️ 试用期内不能给虚拟机挂 GPU",
+   "cond": "新客专享；需绑卡验证，不升级付费账号不扣费；⚠️ 2026-11-16 起新账号的 $300 额度不能用于 Gemini Platform（原 Vertex AI）与 AI Studio 的 Gemini API，只能走免费层或付费账单；试用期内不能给虚拟机挂 GPU",
    "steps": "注册 Google Cloud → 领 $300 额度 → 免费层里开 e2-micro（美国俄勒冈 / 爱荷华 / 南卡区域）",
    "url": "https://cloud.google.com/free"
   },
