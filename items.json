@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,97 @@
   }
  ],
  "items": [
+  {
+   "id": "akamai-linode-100-credit",
+   "cat": "server",
+   "time": "12-07 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "Akamai Cloud（Linode）新客送 $100 额度：60 天内可用，云主机/存储/K8s 都能开",
+   "quota": "$100 新客赠金，60 天内可用；共享 CPU 主机 $5/月起，$100 够跑 2 个月小机或搭一套测试环境；可用 Compute、对象存储、块存储、NodeBalancer、托管 K8s",
+   "deadline": "注册后 60 天内用完，过期作废；常驻新客福利",
+   "cond": "⚠️ 仅限新客；须绑有效支付方式验证（Visa/Mastercard/Amex/PayPal 等，仅预授权、不扣费）；GPU 不参加；超 $100 部分按标准价扣卡，60 天后在跑的机器自动按标准价计费，到期前记得删机",
+   "steps": "打开 linode.com/lp/free-credit-100-5000 注册 → 绑支付方式验证 → 账单页确认 $100 到账 → 开实例使用",
+   "url": "https://www.linode.com/lp/free-credit-100-5000/"
+  },
+  {
+   "id": "digitalocean-200-credit",
+   "cat": "server",
+   "time": "12-07 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "DigitalOcean 新客送 $200 额度 60 天：Droplet/数据库/K8s/App 平台全能用",
+   "quota": "$200 新客赠金，60 天内可用；Basic Droplet $4/月起，$200 够跑多台小机两个月；GPU Droplet 也能用额度开",
+   "deadline": "注册后 60 天内用完，过期作废；常驻新客福利",
+   "cond": "⚠️ 仅限从未付费/未领过试用的新客；须绑有效信用卡或 PayPal 验证（试用期内不扣费）；超 $200 部分按标准价扣卡，60 天后在跑的资源自动按标准价计费，到期前记得删机",
+   "steps": "打开 try.digitalocean.com 注册 → 绑卡验证 → 确认 $200 到账 → 开 Droplet/数据库/K8s 使用",
+   "url": "https://try.digitalocean.com/businesscloud/"
+  },
+  {
+   "id": "cloudferro-250-trial",
+   "cat": "server",
+   "time": "12-07 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "CloudFerro 欧洲云免费试用 €250 额度：含 GPU（A100/H100/L40S），另可申最高 €10,000 评估额度",
+   "quota": "免费试用 €250 额度，可用于全部服务：云主机、GPU 实例（A100/H100/L40S）、存储、K8s、托管数据库/Notebook；另有 Spark/Orbit/Mission 评估额度最高 €2,000/€5,000/€10,000（须申请）",
+   "deadline": "常驻免费试用；额度有效期以账户到账显示为准（官网一处称 6 个月）",
+   "cond": "⚠️ 须注册账号并建组织、提供账单地址与税号（法人/教育/研究机构）；免费额度须提交申请、逐案审批，不是注册即自动到账；用户有个体户执照（统一社会信用代码）可按组织注册；欧洲节点（波兰/德国/法国）",
+   "steps": "打开 cloudferro.com/pricing/free-trial 注册账号 → 完善组织与税号信息 → 提交免费试用申请 → 审批通过后在 Billing → Credits 查额度 → 开实例使用",
+   "url": "https://cloudferro.com/pricing/free-trial/"
+  },
+  {
+   "id": "huggingface-zerogpu-free",
+   "cat": "gpu",
+   "time": "12-07 11:11",
+   "hot": 85,
+   "badge": "最新",
+   "title": "Hugging Face ZeroGPU 免费档：每天 5 分钟 RTX Pro 6000 Blackwell（48GB），可托管 2 个 GPU Space",
+   "quota": "免费账号每天 5 分钟 GPU 用量（RTX Pro 6000 Blackwell 半卡 48GB 显存，xlarge 整卡 96GB 按 2 倍扣）；可免费托管 2 个 ZeroGPU Space（Gradio）；未登录访客每天 2 分钟",
+   "deadline": "常驻免费档，无截止日",
+   "cond": "注册即用，不绑卡；⚠️ 每天只有 5 分钟，只够跑轻量推理/Demo，不适合训练或批量任务；托管 Space 须账号邮箱已验证且注册满 30 天；用量按 24 小时滚动窗口重置；免费档排队优先级中等",
+   "steps": "注册 huggingface.co 账号并验证邮箱 → 用别人的 ZeroGPU Space 直接跑，或满 30 天后建自己的 Gradio Space 选 ZeroGPU 硬件",
+   "url": "https://huggingface.co/docs/hub/main/spaces-zerogpu"
+  },
+  {
+   "id": "google-ai-pro-students",
+   "cat": "tools",
+   "time": "12-07 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "Google AI Pro 学生版免费 1 年：美国在读大学生领 Pro（$239.88），非美学生领 AI Plus，12-31 截止",
+   "quota": "美国在读大学生：Google AI Pro 免费 12 个月（$19.99/月，含高额度 Gemini、5TB 存储、视频生成）；美国以外 140+ 市场的在读学生：Google AI Plus 免费 12 个月（2 倍用量、400GB 存储）",
+   "deadline": "2026-12-31 前领取；领到后 12 个月内有效",
+   "cond": "⚠️ 仅限 18 岁以上在读大学生，须 SheerID 在读验证（学校邮箱）；须绑有效支付方式，到期自动按 $19.99/月续费、记得取消；⚠️ 用户本人大概率不符合（非美国在读，UNED 仅为 Futuro Estudiante 未正式入学），且已有 2 个月 Pro 试用至 2027-02-05；学生试用过期者也可再领",
+   "steps": "个人 Google 账号打开 one.google.com/ai-student → 点 Claim Free Student Plan → SheerID 验证在读身份 → 绑支付方式 → 确认账单显示 $0/12 个月",
+   "url": "https://one.google.com/ai-student"
+  },
+  {
+   "id": "github-copilot-students",
+   "cat": "tools",
+   "time": "12-07 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "GitHub Copilot 学生版免费：代码补全不限量 + 每月 200 AI 积分，学生包附赠",
+   "quota": "验证通过后 Copilot Student 免费：代码补全不限量（免费版每月仅 2000 次），每月 200 GitHub AI 积分（约 $2 模型用量）用于聊天/智能体/CLI；另含学生包：GitHub Pro、每月 3000 分钟 Actions、180 小时 Codespaces 等",
+   "deadline": "长期学生福利；资格每月复核，学生身份失效即降回免费版",
+   "cond": "⚠️ 仅限 13 岁以上在读学位/文凭课程学生，须经 GitHub Education 验证（学校邮箱 + 在读证明）；无模型选择器（自动选模型）、不含第三方智能体；积分每月 1 日重置不结转",
+   "steps": "打开 github.com/education 申请 GitHub Student Developer Pack（学校邮箱验证）→ 通过后在 Copilot 设置里开通 Copilot Student",
+   "url": "https://github.com/education"
+  },
+  {
+   "id": "openai-codex-students",
+   "cat": "tools",
+   "time": "12-07 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "OpenAI Codex 学生版送 $100 额度（2500 积分）：美/加在读大学生，12 个月内用完",
+   "quota": "$100 Codex 额度（2500 积分），用于 OpenAI 编程智能体 Codex（网页/CLI/IDE 插件）；免费版 ChatGPT 账号也能领，不用开 Plus",
+   "deadline": "常驻学生福利；额度自到账起 12 个月内有效",
+   "cond": "⚠️ 仅限美国/加拿大在读大学生且领用时身处美/加，须 SheerID 验证（大学邮箱）；不是 API 额度，只能在 Codex 里用、不能转 API；每人限领一次；用户本人在中国/西班牙，不符合",
+   "steps": "个人 ChatGPT 账号打开 chatgpt.com/codex/students → SheerID 验证在读身份 → 2500 积分自动到账 → 在 Codex 里使用",
+   "url": "https://chatgpt.com/codex/students/"
+  },
   {
    "id": "firmable-250-credit",
    "cat": "api",
