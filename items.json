@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,97 @@
   }
  ],
  "items": [
+  {
+   "id": "gemini-api-free-tier",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 93,
+   "badge": "最新",
+   "title": "Google Gemini API 免费档：Gemini 4 Hydrogen 输入输出全免费，1M 上下文，不绑卡",
+   "quota": "Gemini 4 Hydrogen（1M 上下文，日常编码与智能体工作流定位）在免费档输入/输出/缓存全部免费；另有 Gemini 4 Live、Live Translate 免费档可用；付费档同模型输入 $1.50/百万、输出 $7.50/百万",
+   "deadline": "常驻免费档，无截止日（以官网定价页为准）",
+   "cond": "Google 账号在 AI Studio 建 Key 即用，不绑卡；⚠️ 免费档内容会被用于改进 Google 产品，别传敏感内容；欧洲经济区/瑞士/英国须用付费服务；免费档有限速；旗舰 Gemini 4 Carbon/Neon 不在免费档",
+   "steps": "打开 aistudio.google.com → 建 API Key → 调 gemini-4-hydrogen（OpenAI 兼容格式亦可）",
+   "url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "axforge-free-3m",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 88,
+   "badge": "最新",
+   "title": "AxForge 新账号每月免费 300 万 Token：Qwen/GLM/MiMo/DeepSeek 开源模型，欧洲托管",
+   "quota": "每 30 天免费 300 万 Serverless Token，可调 Qwen3.8 27B、Qwen4 35B、GLM-5.3-Flash、MiMo-V2.6-Flash、DeepSeek V4.1 Flash、Inkling 2 Mini、Nemotron 3.5 等 10+ 开源模型；OpenAI 兼容接口，另有图片/语音/OCR 按量计费",
+   "deadline": "常驻免费档，每 30 天刷新",
+   "cond": "⚠️ 须过一次绑卡验证（仅验证、不扣费）；免费档在忙时排队靠后、并发 1；提示词与补全只在内存处理、不写盘、不用于训练；欧洲斯德哥尔摩/马拉加节点",
+   "steps": "打开 axforge.ai/pricing 注册 → 完成绑卡验证 → 控制台建 API Key → OpenAI 兼容接口调用",
+   "url": "https://axforge.ai/pricing"
+  },
+  {
+   "id": "runcrate-weekly-free",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "Runcrate 每周免费推理：DeepSeek V4.1 Flash / GLM 5.3 / gpt-oss 120B 等 5 个编程模型，不绑卡",
+   "quota": "每周免费额度（每周一 00:00 UTC 重置）可调 5 个开源编程模型：DeepSeek-V4.1-Flash（含 1017 版）、GLM-5.3、GLM-5.3-Flash、gpt-oss-120B、Qwen3.8-Flash；OpenAI 兼容接口，可直接接 Claude Code / Codex / Cursor / OpenCode / Cline",
+   "deadline": "常驻每周免费档，每周一重置",
+   "cond": "⚠️ 须用注册满 30 天的 GitHub 账号登录才免卡；Google 登录须绑已验证的借记/贷记卡（预付卡不行）；每周免费额度具体数额官网未公布、只能在控制台查看，用完即停、等下周重置（不开 Extra 用量就不会扣费）；免费请求由第三方模型商承接，按其条款处理提示词",
+   "steps": "打开 runcrate.ai/inference/free → 用 30 天以上 GitHub 账号登录 → 控制台 API Keys 页建 Key → 在编程工具里把 base URL 指到 Runcrate",
+   "url": "https://www.runcrate.ai/inference/free"
+  },
+  {
+   "id": "voyage-ai-200m-free",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 92,
+   "badge": "最新",
+   "title": "Voyage AI（MongoDB）每模型首 2 亿 Token 免费：向量嵌入 + 重排，不绑卡",
+   "quota": "每个现役模型各送首 2 亿 Token 免费：voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-4、rerank-3、rerank-3-lite；voyage-finance-2 / voyage-law-2 各 50M；多模态模型另送 2 亿文本 Token + 1500 亿像素",
+   "deadline": "常驻免费额度（一次性每模型额度，用完按量计费）",
+   "cond": "注册即领，不绑卡（官网定价页未写绑卡要求）；⚠️ 免费额度不适用于 Batch API（33% 折扣的批量接口）；额度按账号一次性给，不每月刷新；用量达 $100/$1000 后自动升档提限速",
+   "steps": "打开 docs.voyageai.com 注册 → 控制台建 API Key → 调 voyage-4-lite 等模型做 RAG 嵌入/重排",
+   "url": "https://docs.voyageai.com/docs/pricing"
+  },
+  {
+   "id": "reducto-150-free",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Reducto 文档解析 API 送 $150 免费额度：解析/抽取/拆分/编辑，5 个 Studio 席位",
+   "quota": "$150 免费使用额度（Standard 按量档）：r-1 Parse $10/千页、r-1 mini Parse $1/千页、Extract $20/千页、Split $20/千页；$150 约可解析 15 万页 mini 档或 1.5 万页 r-1 档；含 Reducto Studio 5 个席位、30+ 文件格式",
+   "deadline": "常驻新账号赠金，官网未公布额度有效期",
+   "cond": "注册即领，官网定价页未写绑卡要求；⚠️ 免费额度用完转标准价按量计费，记得先确认不自动扣费；另有迁移奖励（从其他解析商迁过来最高 $5000，需申请）",
+   "steps": "打开 reducto.ai/pricing 注册 Standard 账号 → 确认 $150 额度到账 → 建 API Key 调 Parse/Extract 接口",
+   "url": "https://reducto.ai/pricing"
+  },
+  {
+   "id": "llamaparse-10k-free",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 87,
+   "badge": "最新",
+   "title": "LlamaParse 每月免费 1 万积分：PDF/Office 文档解析转 Markdown/JSON，不绑卡",
+   "quota": "每月免费 10,000 积分（每月重置不结转）：Fast 档每页 1 积分（约 1 万页/月）、Cost-effective 每页 3 积分、Agentic 每页 10 积分；支持 130+ 格式、表格/图表/图片解析、结构化 JSON 抽取；重解析缓存文件 0 积分",
+   "deadline": "常驻免费档，每月刷新不结转",
+   "cond": "注册即用，官网定价页未写绑卡要求；⚠️ 额度用完任务暂停、不会自动扣费，买积分包或开自动续充才继续；免费档 5 个并发任务、1 个项目",
+   "steps": "打开 llamaindex.ai/pricing 注册 → 选 Pay-as-you-go $0 档 → 控制台建 Key 调 LlamaParse 解析接口",
+   "url": "https://llamaindex.ai/pricing"
+  },
+  {
+   "id": "keenable-100k-free",
+   "cat": "api",
+   "time": "12-08 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "Keenable 搜索 API 每月免费 10 万次：联网搜索 + 页面抓取，不绑卡",
+   "quota": "每月免费 100,000 次请求（价值 $400）：搜索与页面抓取各算 1 次；免 Key 也能直接调（按 IP 限流）；支持实时/专业搜索模式、Time Machine 历史版本、MCP/CLI/SDK",
+   "deadline": "常驻免费档，每月在账号激活日重置",
+   "cond": "注册建 API Key 即用，不绑卡；⚠️ 用一次性/隐私邮箱（如 Proton/Tuta）注册起步只有每月 1000 次，须在控制台存一张卡（不扣费）才提到 10 万次；超额后按 $4/千次从预付余额扣，用完即停",
+   "steps": "打开 keenable.ai/pricing 注册 → 控制台建 API Key → 调 /v1/search 或 /v1/fetch；隐私邮箱注册的先在控制台存卡解锁满额",
+   "url": "https://keenable.ai/pricing"
+  },
   {
    "id": "akamai-linode-100-credit",
    "cat": "server",
@@ -1215,13 +1306,14 @@
    "cat": "gpu",
    "time": "12-04 11:11",
    "hot": 87,
-   "badge": "最新",
+   "badge": "已结束",
    "title": "Fireworks AI 免费微调 Muse Glimmer 30B 训练不要钱，延期至 12 月 7 日",
    "quota": "Muse Glimmer 30B 的 SFT/DPO/RL 训练免费；推理另行计费",
-   "deadline": "2026-12-07 截止（官方 12-01 更新：免费训练延期，原 11-30 已延至 12-07）",
+   "deadline": "已结束：免费训练至 2026-12-07（官方博客确认），现已截止",
    "cond": "无需绑卡",
    "steps": "注册 Fireworks AI → 按官方博客指引提交训练任务",
-   "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free"
+   "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free",
+   "status": "ended"
   },
   {
    "id": "e2b-hobby",
