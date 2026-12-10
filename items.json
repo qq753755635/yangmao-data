@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,97 @@
   }
  ],
  "items": [
+  {
+   "id": "cerebras-free-tier",
+   "cat": "api",
+   "time": "12-10 11:11",
+   "hot": 92,
+   "badge": "最新",
+   "title": "Cerebras 免费档每天 100 万 Token：gpt-oss-120B / Qwen3 235B / Llama 3.1 8B，不绑卡",
+   "quota": "每天免费 100 万 Token（约合每月 3000 万）：gpt-oss-120b、Qwen3 235B Instruct/Thinking、Qwen3 Coder 480B、Llama 3.1 8B、Llama 4 Scout/Maverick、GLM 4.7 等；晶圆级推理，速度 2000+ Token/秒；OpenAI 兼容接口 api.cerebras.ai/v1",
+   "deadline": "常驻免费档，无截止日（免费档上下文默认 8K Token）",
+   "cond": "邮箱注册建 API Key 即用，不绑卡；⚠️ 限速 30 次/分钟、6 万 Token/分钟；免费档仅供开发/评测，不适合生产；Llama 3.3 70B 与 Qwen3 32B 已于 2026-02-16 下线，别再调这两个模型 ID",
+   "steps": "打开 cloud.cerebras.ai 注册 → 控制台建 API Key → base URL 设 https://api.cerebras.ai/v1，模型填 gpt-oss-120b 或 qwen-3-235b-a22b-instruct-2507",
+   "url": "https://cerebras.ai/pricing"
+  },
+  {
+   "id": "mistral-experiment-free",
+   "cat": "api",
+   "time": "12-10 11:11",
+   "hot": 90,
+   "badge": "最新",
+   "title": "Mistral La Plateforme 免费 Experiment 档：每月 10 亿 Token，全系模型，不绑卡",
+   "quota": "每月最高 10 亿 Token 免费：Mistral Large 4、Mistral Small 4、Ministral 3、Codestral、Magistral 推理模型、Mistral Embed、OCR 4.1 等全系可用；另有 DeepSeek V4.1 Flash、GLM 5.3 等第三方模型托管；OpenAI 兼容接口 api.mistral.ai/v1",
+   "deadline": "常驻免费档（2024-09 上线至今未缩水），无截止日",
+   "cond": "注册 + 手机验证即可，不绑卡；⚠️ 限速约 1 次/秒（2 次/分钟口径）、50 万 Token/分钟，每月 10 亿 Token 上限按模型计；免费档请求默认可被用于模型训练（管理后台 Privacy 里可 opt-out）；一个手机号只能开一个免费档",
+   "steps": "打开 console.mistral.ai 注册并手机验证 → 控制台建 API Key → 调 api.mistral.ai/v1，模型填 mistral-large-latest / mistral-small-latest 等",
+   "url": "https://console.mistral.ai"
+  },
+  {
+   "id": "kamatera-100-trial",
+   "cat": "server",
+   "time": "12-10 11:11",
+   "hot": 86,
+   "badge": "最新",
+   "title": "Kamatera 新客 $100 免费试用 30 天：任意配置云服务器，1TB 流量",
+   "quota": "$100 免费试用额度，30 天内可用：1 台任意配置云服务器（额度内自由选配）、NVMe SSD、1TB 出入流量、平台全部功能开放",
+   "deadline": "注册后 30 天内用完，过期作废；常驻新客试用",
+   "cond": "⚠️ 仅限新客；须绑卡验证（第三方口径，官网试用页未明示）；30 天后在跑的服务器自动按标准价计费，到期前记得删机；全球 20+ 数据中心",
+   "steps": "打开 kamatera.com/free-trial 注册 → 绑卡验证 → 确认 $100 额度到账 → 按额度内配置开一台云服务器",
+   "url": "https://www.kamatera.com/free-trial/"
+  },
+  {
+   "id": "kilo-gateway-free",
+   "cat": "api",
+   "time": "12-10 11:11",
+   "hot": 85,
+   "badge": "最新",
+   "title": "Kilo Gateway 免费模型池：15 款免费模型，每模型每天 200 次，不绑卡",
+   "quota": "15 款免费模型（OpenAI 兼容接口 api.kilo.ai/v1）：meta/muse-ember-1.1（1M 上下文）、recursive/flint-v1.1、scaledown/toolcall、NVIDIA Nemotron 3.5/3 系列、Google Gemma 4 31B、subq-savant-1.4（4M 上下文）等；每模型每天 200 次请求、20 次/分钟",
+   "deadline": "常驻免费档（免费阵容会轮换，以官网 Gateway 页为准）",
+   "cond": "注册建 API Key 即用，不绑卡；⚠️ 免费模型阵容会轮换，别把长期流程押在某个模型上；各模型每日上限以官网显示为准",
+   "steps": "打开 kilo.ai/gateway 注册 → 建 API Key → base URL 设 https://api.kilo.ai/v1 选免费模型调用",
+   "url": "https://kilo.ai/gateway"
+  },
+  {
+   "id": "requesty-free-models",
+   "cat": "api",
+   "time": "12-10 11:11",
+   "hot": 84,
+   "badge": "最新",
+   "title": "Requesty 免费模型：Nemotron 3 Ultra 550B 等 4 款，每天 200 次，不绑卡",
+   "quota": "4 款免费模型（OpenAI 兼容接口 router.requesty.ai/v1）：NVIDIA Nemotron 3.5 Lightning、Nemotron 3 Ultra 550B、Nemotron 3 Nano Omni 推理版、Google Gemma 4 31B；每天共 200 次请求（4 款共享）",
+   "deadline": "常驻免费档（免费阵容会轮换，以官网定价页为准）",
+   "cond": "邮箱注册建 API Key 即用，不绑卡；⚠️ 每天 200 次是 4 个模型共享的总额度，用完等次日；免费阵容会轮换",
+   "steps": "打开 requesty.ai/pricing 注册 → 建 API Key → base URL 设 https://router.requesty.ai/v1 选免费模型调用",
+   "url": "https://www.requesty.ai/pricing"
+  },
+  {
+   "id": "nous-portal-free",
+   "cat": "api",
+   "time": "12-10 11:11",
+   "hot": 80,
+   "badge": "最新",
+   "title": "Nous Portal 免费 API：Upstage Solar Mini 4.5，50 次/分钟，不绑卡",
+   "quota": "Upstage Solar Mini 4.5（512K 上下文）免费调用：限速 50 次/分钟、50 万 Token/分钟；OpenAI 兼容接口 inference-api.nousresearch.com/v1",
+   "deadline": "常驻免费档，官方未公布每日总量上限与结束日",
+   "cond": "注册免费账号建 API Key 即用，不绑卡；⚠️ 目前免费阵容只有这 1 个模型（轻量小模型，适合分类/抽取/轻量对话，别当旗舰模型用）；每日总量上限官网未公布，以控制台显示为准",
+   "steps": "打开 portal.nousresearch.com 注册 → 建 API Key → base URL 设 https://inference-api.nousresearch.com/v1，模型填 upstage/solar-mini-4-5:free",
+   "url": "https://portal.nousresearch.com/api-docs"
+  },
+  {
+   "id": "ovh-ai-endpoints-free",
+   "cat": "api",
+   "time": "12-10 11:11",
+   "hot": 82,
+   "badge": "最新",
+   "title": "OVHcloud AI Endpoints 免 Key 免费试模型：28 款开源模型，Qwen 3.5 397B / gpt-oss-120B 都能调",
+   "quota": "28 款模型免 Key 直接调（OpenAI 兼容接口 endpoints.ai.cloud.ovh.net/v1）：Qwen 3.5 397B、Qwen3 系列、gpt-oss-120B/20B、DeepSeek V4.1 Flash、Nemotron 3、Solaria 3、Whisper Large V3、bge-m3 嵌入等；TTS/翻译/摘要/OCR 也有",
+   "deadline": "常驻免费试用（以官网 AI Endpoints 页为准）",
+   "cond": "不用注册、不用 Key、不用绑卡，按 IP 限流；⚠️ 限速仅 2 次/分钟/IP，墙很低，只能轻量试模型、别当主力 API；正式用量须注册 OVHcloud 账号走付费端点",
+   "steps": "直接调 https://endpoints.ai.cloud.ovh.net/v1（OpenAI 兼容格式，无需 Authorization）→ 选模型试调用；要稳定用量去 OVHcloud 注册账号",
+   "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
   {
    "id": "gemini-api-free-tier",
    "cat": "api",
@@ -1829,6 +1920,62 @@
    "cond": "邮箱注册即可，免费版不绑卡；服务在境外，大陆访客打开速度先实测",
    "steps": "打开 crisp.chat → 注册选 Free 版 → 把小部件代码贴到网站",
    "url": "https://crisp.chat/en/pricing/"
+  },
+  {
+   "id": "firefox-vpn-free",
+   "cat": "tools",
+   "time": "12-09 18:45",
+   "hot": 56,
+   "badge": "",
+   "status": "active",
+   "title": "Firefox 内置免费 VPN：iPhone 每月 5GB / 桌面安卓 50GB",
+   "quota": "iPhone 端每月 5GB（不用注册、只在 Firefox 内生效）；电脑和安卓每月 50GB（登录免费账号开启）",
+   "deadline": "长期免费，分批推送中，没刷到等几天",
+   "cond": "必须用 Firefox 浏览器；流量走 Mozilla 合作方网络，注册类/查地区类用途够用，别当主力节点",
+   "steps": "Firefox 菜单 → 设置 → 打开内置 VPN（iPhone）；桌面/安卓登录免费账号后开启",
+   "url": "https://www.firefox.com"
+  },
+  {
+   "id": "quackr-sms-free",
+   "cat": "tools",
+   "time": "12-09 18:45",
+   "hot": 58,
+   "badge": "",
+   "status": "active",
+   "title": "Quackr 免费海外接码：30+ 国家临时号码收短信验证码",
+   "quota": "免费，无需注册，打开网页选国家号码即可收短信；号码每月更新一批",
+   "deadline": "长期可用",
+   "cond": "公开号码，验证码人人可见——只用于不重要的注册；重要账号别用，大平台可能屏蔽虚拟号",
+   "steps": "打开 quackr.io → 选国家和号码 → 在目标站填该号码 → 回页面刷新看验证码",
+   "url": "https://quackr.io"
+  },
+  {
+   "id": "upcloud-200eur",
+   "cat": "server",
+   "time": "12-09 18:52",
+   "hot": 70,
+   "badge": "",
+   "status": "active",
+   "title": "UpCloud 新用户送 €200 额度（30 天）——领取须信用卡验证",
+   "quota": "€200 云额度，可开服务器/Kubernetes/存储，15 个数据中心，30 天内用完",
+   "deadline": "注册后 30 天",
+   "cond": "2026-12-09 实测：账号可免卡注册，但第 2 步『开始试用』强制有效信用卡验证才发放额度（官方称验证不收费）；不绑卡则额度不到账",
+   "steps": "upcloud.com 注册 → 邮箱验证 → 控制台第 2 步信用卡验证后额度才发放",
+   "url": "https://upcloud.com"
+  },
+  {
+   "id": "otun-m-residential-28d",
+   "cat": "tools",
+   "time": "12-09 22:40",
+   "hot": 65,
+   "badge": "",
+   "status": "active",
+   "title": "OTun-M 住宅 IP：新用户试用 7 天/10GB 免绑卡，活动叠满最高 28 天/40GB（限 500 名）",
+   "quota": "住宅 IP 线路，美/中/日/新/德/英六区可切换；官方常驻试用 7 天/10GB，普通线路与住宅线路各一份、可分开领（合计最高 14 天）；付费档 Residential 100GB $2.99/月",
+   "deadline": "28 天活动限 500 名、长期开放（以 App 内规则为准）；常驻试用无截止",
+   "cond": "2026-12-09 核查官网与应用商店：开发商 Situs Technologies LLC，iOS/Android 均上架；试用不绑卡、一号一份。帖子宣传的 28 天/40GB 是做满 App 内任务的上限（X 发文、X 留言截图、报 Bug、签到 7 天），X 账号被冻的人做不了 X 任务、拿不满",
+   "steps": "装 OTun-M App（官网 situstechnologies.com 或应用商店）→ 注册账号 → 领 7 天/10GB 试用 → 住宅线路试用单独再领一份 → 有余力再做 App 内任务叠时长",
+   "url": "https://situstechnologies.com"
   }
  ]
 }
