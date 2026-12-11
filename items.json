@@ -1,6 +1,6 @@
 {
  "site": "AI羊毛线报",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "cats": [
   {
    "slug": "api",
@@ -28,6 +28,45 @@
   }
  ],
  "items": [
+  {
+   "id": "meta-muse-ember-11-free",
+   "cat": "api",
+   "time": "12-11 11:11",
+   "hot": 95,
+   "badge": "限时",
+   "title": "Meta Muse Ember 1.1 限时免费 API：1M 上下文，免费到 12-15（美西时间）",
+   "quota": "muse-ember-1.1 在 Meta Model API / Muse Code / OpenRouter / OpenCode / Oracle / Vercel 等渠道限时 $0 调用；1M 上下文、文本/图片/音频/视频多模态；免费期官方定价页口径限速约 150 次/分钟、300 万 Token/分钟（以官网为准）；免费期后 $0.07/百万输入、$0.35/百万输出、缓存输入 $0.002/百万，无长上下文加价",
+   "deadline": "2026-12-15 23:59 PST（北京时间 12-16 15:59）截止，之后自动转按量计费",
+   "cond": "Meta Model API 账号建 API Key 即用（OpenAI 兼容）；⚠️ 注册/开通环节可能要求绑支付方式验证，免费期不收费，但到期后继续调用会扣费，不想付费的 12-15 前停用或删 Key；其他模型/渠道可能另收费",
+   "steps": "打开 dev.meta.ai 注册 Meta Model API → API Keys 页建 Key → base URL 设 https://api.meta.ai/v1，模型填 muse-ember-1.1；或在 OpenRouter/OpenCode 里选同名免费模型",
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+  },
+  {
+   "id": "modelbest-minicpm-v47-free",
+   "cat": "api",
+   "time": "12-11 11:11",
+   "hot": 82,
+   "badge": "最新",
+   "title": "面壁 ModelBest MiniCPM-V 4.7 限时免费 API：35B-A3B 视觉模型 + OCR，256K 上下文",
+   "quota": "MiniCPM-V-4.7-1B 与 MiniCPM-V-4.7-35B-A3B 输入输出均 0 积分限时免费（图片/多图/视频理解、256K 上下文、思考模式、工具调用）；MiniCPM-OCR-1.0 与 OCR-Jev 文档解析同样限时免费；文本小模型 MiniCPM5-1B/2B 按积分计价不在免费内",
+   "deadline": "限时免费，官方未公布结束日；平台称模型/价格变更提前一周公告",
+   "cond": "国内站 platform.modelbest.cn 需大陆手机号登录；国际站 platform.modelbest.ai 可邮箱/Google/GitHub 注册；未见绑卡要求；免费模型仍有限速（第三方口径约 30 次/分钟），不适合大批量生产",
+   "steps": "注册面壁开放平台 → 控制台建 API Key → base URL 国内站 https://api.modelbest.cn/v1（国际站 https://api.modelbest.ai/v1），模型填 MiniCPM-V-4.7-35B-A3B 或 MiniCPM-V-4.7-1B",
+   "url": "https://platform.modelbest.ai/console/docs/models"
+  },
+  {
+   "id": "videoproc-christmas-2026",
+   "cat": "tools",
+   "time": "12-11 11:11",
+   "hot": 78,
+   "badge": "限时",
+   "title": "VideoProc 圣诞日历送软件：Converter AI 赠送版 + 26 款合作软件，填邮箱领码",
+   "quota": "VideoProc Converter AI giveaway 版（转码/压缩/下载/录屏/剪辑 + 旧版 AI 超分、补帧、防抖）加 26 款合作软件（Ashampoo WinOptimizer 28、DearMob iPhone Manager、VideoProc Vlogger 等多款为终身授权，少数为 3–6 个月或积分）；官方宣称总价值约 $1,340",
+   "deadline": "圣诞活动期，页面倒计时约至 2026-12-27；部分礼品限量 200–1,500 份，先到先得",
+   "cond": "全球成年用户均可，填有效邮箱收下载链接与授权码，不绑卡；⚠️ giveaway 版锁定旧版本与旧 AI 模型、无免费更新、不含 Image AI/Audio AI，授权多为单机；领码需接受营销邮件",
+   "steps": "打开官网圣诞日历页 → 对想要的软件点 Get It Free → 填邮箱 → 查收邮件里的下载链接和授权码，装对应版本激活",
+   "url": "https://www.videoproc.com/campaign/adventscalender.htm"
+  },
   {
    "id": "cerebras-free-tier",
    "cat": "api",
